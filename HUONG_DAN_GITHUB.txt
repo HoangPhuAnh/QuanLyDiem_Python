@@ -1,0 +1,20 @@
+HUONG DAN DAY DU AN LEN GITHUB
+================================
+
+1. Tao repository Public tren GitHub voi ten: QuanLyDiem_Python.
+   Khong tao them README, .gitignore hoac LICENSE tren GitHub.
+
+2. Mo Terminal tai thu muc QuanLyDiem_Python va chay:
+   git branch -M main
+   git remote add origin https://github.com/<ten-tai-khoan>/QuanLyDiem_Python.git
+   git push -u origin main
+
+3. Thay <ten-tai-khoan> bang ten tai khoan GitHub cua ban.
+   Khi Git yeu cau xac thuc, dang nhap theo huong dan cua GitHub.
+   Khong chia se token/mat khau va khong ghi token vao ma nguon.
+
+4. Mo repository tren GitHub, kiem tra cac tep va lich su commit.
+   Sao chep URL repository de nop cho giang vien.
+
+Luu y: Du an da duoc khoi tao Git va co 2 commit cuc bo.
+Len GitHub can tai khoan va thao tac xac thuc cua chinh ban.

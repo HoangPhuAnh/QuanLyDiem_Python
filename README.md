@@ -52,6 +52,10 @@ python3 -m unittest discover -s tests -v
 - Kiểm tra lỗi thiếu tệp và điểm không hợp lệ.
 
 ## Thông tin tác giả
-- Họ tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
+- Họ tên:Hoang Phu Anh
+- msv:2400613
+- lop:K4828-CNTT1
+
+
+
+
